@@ -1,0 +1,242 @@
+{
+ "updated": null,
+ "bikes": [
+  {
+   "slug": "2011-honda-cbr250r",
+   "title": "2011 Honda CBR250R",
+   "year": "2011",
+   "make": "Honda",
+   "model": "CBR250R",
+   "sold": false,
+   "specs": [],
+   "description": [],
+   "photos": [
+    {
+     "src": "stock/2011-honda-cbr250r/77da4de9e5.jpg",
+     "thumb": "stock/2011-honda-cbr250r/77da4de9e5-t.jpg",
+     "w": 1800,
+     "h": 1383
+    },
+    {
+     "src": "stock/2011-honda-cbr250r/eb83880c1d.jpg",
+     "thumb": "stock/2011-honda-cbr250r/eb83880c1d-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2011-honda-cbr250r/d2c71cef81.jpg",
+     "thumb": "stock/2011-honda-cbr250r/d2c71cef81-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2011-honda-cbr250r/fb34ea0d7d.jpg",
+     "thumb": "stock/2011-honda-cbr250r/fb34ea0d7d-t.jpg",
+     "w": 1800,
+     "h": 1364
+    },
+    {
+     "src": "stock/2011-honda-cbr250r/5780143e3f.jpg",
+     "thumb": "stock/2011-honda-cbr250r/5780143e3f-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2011-honda-cbr250r/e6f0dd349a.jpg",
+     "thumb": "stock/2011-honda-cbr250r/e6f0dd349a-t.jpg",
+     "w": 1800,
+     "h": 1372
+    },
+    {
+     "src": "stock/2011-honda-cbr250r/19800cba5c.jpg",
+     "thumb": "stock/2011-honda-cbr250r/19800cba5c-t.jpg",
+     "w": 1800,
+     "h": 1435
+    },
+    {
+     "src": "stock/2011-honda-cbr250r/2195a59699.jpg",
+     "thumb": "stock/2011-honda-cbr250r/2195a59699-t.jpg",
+     "w": 1800,
+     "h": 1501
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "slug": "2019-suzuki-gsx-r-125",
+   "title": "2019 Suzuki GSX-R 125",
+   "year": "2019",
+   "make": "Suzuki",
+   "model": "GSX-R 125",
+   "sold": false,
+   "specs": [],
+   "description": [],
+   "photos": [
+    {
+     "src": "stock/2019-suzuki-gsx-r-125/a44efb6a60.jpg",
+     "thumb": "stock/2019-suzuki-gsx-r-125/a44efb6a60-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2019-suzuki-gsx-r-125/102f827cce.jpg",
+     "thumb": "stock/2019-suzuki-gsx-r-125/102f827cce-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2019-suzuki-gsx-r-125/c9239757b0.jpg",
+     "thumb": "stock/2019-suzuki-gsx-r-125/c9239757b0-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2019-suzuki-gsx-r-125/10b601b495.jpg",
+     "thumb": "stock/2019-suzuki-gsx-r-125/10b601b495-t.jpg",
+     "w": 1800,
+     "h": 1353
+    },
+    {
+     "src": "stock/2019-suzuki-gsx-r-125/e36381c55b.jpg",
+     "thumb": "stock/2019-suzuki-gsx-r-125/e36381c55b-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2019-suzuki-gsx-r-125/e3dfc549e0.jpg",
+     "thumb": "stock/2019-suzuki-gsx-r-125/e3dfc549e0-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2019-suzuki-gsx-r-125/04c28603d1.jpg",
+     "thumb": "stock/2019-suzuki-gsx-r-125/04c28603d1-t.jpg",
+     "w": 1800,
+     "h": 1350
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "slug": "2020-yamaha-xmax-125",
+   "title": "2020 Yamaha XMAX 125",
+   "year": "2020",
+   "make": "Yamaha",
+   "model": "XMAX 125",
+   "sold": false,
+   "specs": [],
+   "description": [],
+   "photos": [
+    {
+     "src": "stock/2020-yamaha-xmax-125/c6c5ec979f.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/c6c5ec979f-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/0caf7f96f4.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/0caf7f96f4-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/08fdf17c5d.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/08fdf17c5d-t.jpg",
+     "w": 1800,
+     "h": 1627
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/acf83c21ac.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/acf83c21ac-t.jpg",
+     "w": 1800,
+     "h": 1537
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/abe9e79636.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/abe9e79636-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/9418152477.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/9418152477-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/94ad1f36df.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/94ad1f36df-t.jpg",
+     "w": 1800,
+     "h": 1584
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/c64d338f8f.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/c64d338f8f-t.jpg",
+     "w": 1800,
+     "h": 1578
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/c4128f4d62.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/c4128f4d62-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/9ba1615cc8.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/9ba1615cc8-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/4099dbd349.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/4099dbd349-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/b8383aff1d.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/b8383aff1d-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/717ce00034.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/717ce00034-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/cd678b19ab.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/cd678b19ab-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/fe25fbf077.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/fe25fbf077-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/6a134e71c2.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/6a134e71c2-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/7369b8b0c3.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/7369b8b0c3-t.jpg",
+     "w": 1800,
+     "h": 1350
+    },
+    {
+     "src": "stock/2020-yamaha-xmax-125/b12a0feb3b.jpg",
+     "thumb": "stock/2020-yamaha-xmax-125/b12a0feb3b-t.jpg",
+     "w": 1800,
+     "h": 1350
+    }
+   ],
+   "added": "2026-12-09"
+  }
+ ]
+}

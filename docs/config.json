@@ -1,0 +1,10 @@
+{
+ "_note": "Contact details shown on the site. Leave a field empty to hide it. The Enquire buttons appear once phone, whatsapp or email is set.",
+ "phone": "",
+ "whatsapp": "",
+ "email": "",
+ "address": "",
+ "hours": "",
+ "instagram": "",
+ "facebook": ""
+}
