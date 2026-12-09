@@ -180,6 +180,17 @@ def build():
     new = json.dumps(payload, indent=1, ensure_ascii=False)
     DATA.write_text(new)
     log(f"{len(bikes)} bikes, {sum(len(b['photos']) for b in bikes)} photos, changed={changed}")
+    new_slugs = {b["slug"]: b for b in bikes}
+    for s, b in new_slugs.items():
+        if s not in old:
+            log("NEW:", b["title"], f"({len(b['photos'])} photos)")
+        elif b["sold"] and not old[s].get("sold"):
+            log("SOLD:", b["title"])
+        elif b != old[s]:
+            log("UPDATED:", b["title"])
+    for s, b in old.items():
+        if s not in new_slugs:
+            log("REMOVED:", b["title"])
     return bikes
 
 
