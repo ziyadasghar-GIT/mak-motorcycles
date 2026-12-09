@@ -49,7 +49,7 @@
     app.innerHTML = `
       <section class="hero"><div class="hero-grid">
         <div class="hero-copy">
-          <div class="rule"><span>MAK Motorcycles</span></div>
+          <div class="rule"><span>Stock updated daily</span></div>
           <h1>Your next<br><span class="ghost">ride is</span><br>in stock<em>.</em></h1>
           <p class="hero-sub">Used motorcycles and scooters, photographed in full so you can see exactly what you're getting.</p>
           <div class="hero-cta">
@@ -108,7 +108,7 @@
     const b = DATA.bikes.find(x => x.slug === slug);
     if (!b) { location.hash = "#/stock"; return; }
     const { make, model } = nameParts(b), p = price(b);
-    const specs = [...(p ? [["Price", p]] : []), ...b.specs.filter(s => s[0] !== "Price"), ["Photos", String(b.photos.length)]];
+    const specs = [...(p ? [["Price", p]] : []), ...b.specs.filter(s => s[0] !== "Price")];
     const others = DATA.bikes.filter(x => x.slug !== slug && !x.sold).slice(0, 3);
     document.title = `${b.title} | MAK Motorcycles`;
     app.innerHTML = `
@@ -128,7 +128,7 @@
             ${b.year ? `<span class="yr">${esc(b.year)}</span>` : ""}
             <h1><small>${esc(make)}</small>${esc(model)}</h1>
             ${b.sold ? `<div class="sold-banner">This bike has been sold</div>` : ""}
-            <dl class="spec-table">${specs.map(s => `<div class="${s[0] === "Price" ? "price" : ""}"><dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd></div>`).join("")}</dl>
+            ${specs.length ? `<dl class="spec-table">${specs.map(s => `<div class="${s[0] === "Price" ? "price" : ""}"><dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd></div>`).join("")}</dl>` : ""}
             ${b.description.length ? `<div class="desc">${b.description.map(t => `<p>${esc(t)}</p>`).join("")}</div>` : ""}
             ${b.sold ? "" : enquireButtons(b)}
           </aside>
