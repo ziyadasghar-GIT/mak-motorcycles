@@ -49,7 +49,6 @@
     app.innerHTML = `
       <section class="hero"><div class="hero-grid">
         <div class="hero-copy">
-          <div class="rule"><span>Stock updated daily</span></div>
           <h1>Your next<br><span class="ghost">ride is</span><br>in stock<em>.</em></h1>
           <p class="hero-sub">Used motorcycles and scooters, photographed in full so you can see exactly what you're getting.</p>
           <div class="hero-cta">
@@ -212,7 +211,6 @@
     DATA = d; CFG = c;
     if (contactItems().length) document.querySelector(".nav-contact").hidden = false;
     document.getElementById("foot-contact").innerHTML = [CFG.phone && `<a href="tel:${esc(CFG.phone.replace(/\s/g, ""))}">${esc(CFG.phone)}</a>`, CFG.email && `<a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a>`, CFG.address && esc(CFG.address)].filter(Boolean).join(" · ");
-    if (d.updated) document.getElementById("foot-updated").textContent = `Stock updated ${fmtDate(d.updated)}`;
     window.addEventListener("hashchange", route);
     route();
   });
