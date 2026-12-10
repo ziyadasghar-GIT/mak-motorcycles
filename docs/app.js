@@ -248,7 +248,7 @@
   ]).then(([d, c]) => {
     DATA = d; CFG = c;
     if (contactItems().length) document.querySelector(".nav-contact").hidden = false;
-    document.getElementById("foot-contact").innerHTML = [CFG.phone && `<a href="tel:${esc(CFG.phone.replace(/\s/g, ""))}">${esc(CFG.phone)}</a>`, CFG.email && `<a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a>`, CFG.address && esc(CFG.address), CFG.instagram && `<a href="${esc(CFG.instagram)}" target="_blank" rel="noopener" aria-label="Instagram" class="foot-ig">${IG_ICON}<span>Instagram</span></a>`, CFG.facebook && `<a href="${esc(CFG.facebook)}" target="_blank" rel="noopener">Facebook</a>`].filter(Boolean).join(" · ");
+    document.getElementById("foot-contact").innerHTML = [CFG.phone && `<a href="tel:${esc(CFG.phone.replace(/\s/g, ""))}">${esc(CFG.phone)}</a>`, CFG.email && `<a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a>`, CFG.address && `<span>${esc(CFG.address)}</span>`, CFG.instagram && `<a href="${esc(CFG.instagram)}" target="_blank" rel="noopener" aria-label="Instagram" class="foot-ig">${IG_ICON}<span>Instagram</span></a>`, CFG.facebook && `<a href="${esc(CFG.facebook)}" target="_blank" rel="noopener">Facebook</a>`].filter(Boolean).join("");
     window.addEventListener("hashchange", route);
     route();
   });

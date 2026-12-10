@@ -211,3 +211,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .cform-foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .cform button[disabled]{opacity:.6;cursor:wait}
 .cform-msg.ok{color:#1a7a2e;font-weight:700}.cform-msg.err{color:var(--red);font-weight:700}
+
+/* footer contact row */
+#foot-contact{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:6px 14px;line-height:1.4}
+#foot-contact>*{display:inline-flex;align-items:center;gap:6px}
+#foot-contact>:not(:first-child)::before{content:"\00b7";color:#8d8a84;margin-right:8px}
+#foot-contact .ig{vertical-align:baseline}
+@media(max-width:720px){#foot-contact{justify-content:flex-start}}
