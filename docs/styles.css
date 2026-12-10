@@ -194,3 +194,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .card{opacity:1;transform:none}
 }
+
+.ig{vertical-align:-4px;flex:none}
+.contact-grid .mono{display:flex;align-items:center;gap:8px}
+.foot-meta a.foot-ig{display:inline-flex;align-items:center;gap:6px}
