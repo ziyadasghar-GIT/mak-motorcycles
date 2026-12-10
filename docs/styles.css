@@ -218,3 +218,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #foot-contact>:not(:first-child)::before{content:"\00b7";color:#8d8a84;margin-right:8px}
 #foot-contact .ig{vertical-align:baseline}
 @media(max-width:720px){#foot-contact{justify-content:flex-start}}
+.cform-row{align-items:end}
+.cform label{white-space:nowrap}
+.cform label input,.cform label textarea{white-space:normal}
