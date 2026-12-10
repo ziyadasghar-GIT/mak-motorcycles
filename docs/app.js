@@ -187,11 +187,47 @@
     return it;
   }
 
+  function contactForm() {
+    return `<form class="cform" id="cform" novalidate>
+      <h2 class="cform-h">Send us a message</h2>
+      <div class="cform-row">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Phone <em>(optional)</em><input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+      <div class="cform-foot"><button class="btn red" type="submit">Send message <span class="arr">→</span></button><span class="cform-msg" role="status"></span></div>
+    </form>`;
+  }
+
+  function bindForm() {
+    const f = document.getElementById("cform"), msg = f.querySelector(".cform-msg"), btn = f.querySelector("button");
+    f.addEventListener("submit", async e => {
+      e.preventDefault();
+      if (!f.checkValidity()) { msg.className = "cform-msg err"; msg.textContent = "Please fill in your name, a valid email and a message."; return; }
+      btn.disabled = true; msg.className = "cform-msg"; msg.textContent = "Sending…";
+      const d = Object.fromEntries(new FormData(f));
+      d._subject = "MAK Motorcycles website enquiry from " + d.name;
+      d._replyto = d.email; d._template = "table"; d._captcha = "false";
+      try {
+        const r = await fetch("https://formsubmit.co/ajax/" + encodeURIComponent(CFG.email), { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(d) });
+        const j = await r.json();
+        if (!r.ok || String(j.success) !== "true") throw 0;
+        f.reset(); msg.className = "cform-msg ok"; msg.textContent = "Thanks, message sent. We'll be in touch soon.";
+      } catch (_) {
+        msg.className = "cform-msg err"; msg.innerHTML = `Couldn't send. Please email <a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a> instead.`;
+      }
+      btn.disabled = false;
+    });
+  }
+
   function renderContact() {
     clearInterval(heroTimer);
     const it = contactItems();
     if (!it.length) { location.hash = "#/"; return; }
-    app.innerHTML = `<section class="contact"><div class="wrap"><div class="rule"><span>Get in touch</span></div><h1 class="page-h" style="margin-top:26px">Contact</h1><div class="contact-grid">${it.join("")}</div></div></section>`;
+    app.innerHTML = `<section class="contact"><div class="wrap"><div class="rule"><span>Get in touch</span></div><h1 class="page-h" style="margin-top:26px">Contact</h1><div class="contact-grid">${it.join("")}</div>${CFG.email ? contactForm() : ""}</div></section>`;
+    if (CFG.email) bindForm();
     window.scrollTo(0, 0);
   }
 

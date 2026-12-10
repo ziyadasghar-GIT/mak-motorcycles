@@ -160,7 +160,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .contact-grid a:hover{background:var(--red);color:#fff}
 .contact-grid a:hover .mono{color:#fff}
 .contact-grid .mono{color:var(--red)}
-.contact-grid strong{font-weight:900;font-variation-settings:"wdth" 78;font-size:1.4rem;text-transform:uppercase;word-break:break-word}
+.contact-grid strong{font-weight:900;font-variation-settings:"wdth" 78;font-size:1.15rem;text-transform:uppercase;overflow-wrap:anywhere}
 
 /* ── footer ─────────────────────────── */
 .foot{background:var(--ink);color:#fff}
@@ -198,3 +198,16 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ig{vertical-align:-4px;flex:none}
 .contact-grid .mono{display:flex;align-items:center;gap:8px}
 .foot-meta a.foot-ig{display:inline-flex;align-items:center;gap:6px}
+
+/* contact form */
+.cform{margin-top:44px;display:flex;flex-direction:column;gap:18px;max-width:860px}
+.cform-h{font-weight:900;font-variation-settings:"wdth" 78;font-size:1.6rem;text-transform:uppercase}
+.cform-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.cform label{display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cform label em{font-style:normal;opacity:.7}
+.cform input,.cform textarea{font:inherit;font-family:var(--cond);font-size:1rem;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:0;padding:12px 14px;width:100%}
+.cform textarea{resize:vertical;min-height:130px}
+.cform input:focus,.cform textarea:focus{outline:3px solid var(--red);outline-offset:0;border-color:var(--red)}
+.cform-foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.cform button[disabled]{opacity:.6;cursor:wait}
+.cform-msg.ok{color:#1a7a2e;font-weight:700}.cform-msg.err{color:var(--red);font-weight:700}
